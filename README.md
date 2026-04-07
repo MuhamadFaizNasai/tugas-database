@@ -1,4 +1,4 @@
-# Database Java - Muhammad Faiz
+# Database Java - Muhammad Faiz Nasai - I.2510032
 
 ## Deskripsi
 Program CRUD sederhana menggunakan Java Swing dan MySQL untuk mengelola data karyawan.
